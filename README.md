@@ -12,6 +12,7 @@ I help businesses grow online through result-driven digital marketing strategies
 - 🎓 Digital Marketing Training
 
 ## 🌐 Connect With Me
+- **Website:** [malikmubeenibrahim.github.io](https://malikmubeenibrahim.github.io)
 - **LinkedIn:** [Malik Mubeen Ibrahim](https://www.linkedin.com/in/malik-mubeen-ibrahim/)
 - **Instagram:** [@malikmubeenibrahim.pk](https://www.instagram.com/malikmubeenibrahim.pk/)
 - **Facebook:** [Facebook Page](https://www.facebook.com/malikmubeenibraheem.pk/)
